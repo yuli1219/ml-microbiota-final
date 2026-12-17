@@ -7,7 +7,7 @@ button{font:inherit;padding:6px 16px;margin:0 6px 8px 0;border:1px solid var(--l
 .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}svg{width:100%;height:auto}
 .bar{height:9px;border-radius:5px;margin:2px 0}.row{display:grid;grid-template-columns:minmax(110px,34%) 1fr;gap:10px;align-items:center;margin:10px 0;overflow-wrap:anywhere}</style></head><body><main>
 <h1>只看腸道菌，能分出不同組別嗎？</h1><p>使用四個公開 16S rRNA 研究的屬層級資料，比較 Random Forest 與 Logistic Regression。選一個研究查看結果。</p>
-<p><small id="who">115-1 機器學習與微生物分析｜姓名：（請填寫）</small></p><nav id="nav"></nav><h2 id="t"></h2><p id="info"></p>
+<p><small id="who">115-1 機器學習與微生物分析｜姓名：洪紹凱</small></p><nav id="nav"></nav><h2 id="t"></h2><p id="info"></p>
 <div class="box" id="pca"></div><p id="leg"></p><p id="note"></p><h2>模型表現</h2><div class="box"><table id="tb"></table></div><p id="say"></p>
 <h2>模型最常用到的 8 個菌屬</h2><p><small>長條為各組平均相對豐度，各菌屬依自己的最大值縮放。重要性由全部樣本估計，僅供探索，不代表因果。</small></p><div class="box" id="top"></div>
 <h2>分析方法</h2><p>屬計數轉為相對豐度後取 log10（加 0.00001）。以 5 折分層交叉驗證重複 5 次取平均，同一受試者的樣本不會同時出現在訓練與測試集。PCA 使用相對豐度開根號（Hellinger 轉換）。</p>
